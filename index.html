@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b2b">
+  <title>GAZLINE — Gaz zapravkalari xaritasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> GAZLINE · O‘zbekiston bo‘ylab gaz shoxobchalari haqida ma’lumot</div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-mark">G</span><span>GAZ<span class="brand-accent">LINE</span><small>SMART STATION GUIDE</small></span></a>
+    <nav id="nav">
+      <a href="#stations">Zapravkalar</a><a href="#prices">Narxlar</a><a href="#how">Qanday ishlaydi</a><a href="#contact">Aloqa</a>
+    </nav>
+    <a class="header-phone" href="tel:+998939020444">☎ +998 93 902 04 44</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menyuni ochish">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> YO‘LINGIZNI OLDINDAN REJALASHTIRING</div>
+        <h1>Yaqin gaz<br><em>zapravkani</em> toping.</h1>
+        <p>Gaz narxlari, bo‘sh joylar, ish vaqti va navbat holati — barchasi bitta qulay platformada.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#stations">Zapravkalarni ko‘rish <b>↗</b></a><a class="btn btn-ghost" href="#prices">Narxlarni ko‘rish</a></div>
+        <div class="hero-note"><span class="live-dot"></span> Ma’lumotlar namunaviy demo rejimida ko‘rsatilmoqda</div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="gas-illustration"><div class="pump-top"></div><div class="pump-screen"><span>READY</span><strong>GAS</strong></div><div class="pump-body"><div class="pump-slot"></div><div class="pump-button"></div></div><div class="pump-base"></div><div class="hose"></div><div class="nozzle"></div></div>
+        <div class="float-card float-card-top"><span class="mini-icon">⌁</span><div><b>Tezkor qidiruv</b><small>O‘zingizga yaqin joyni toping</small></div></div>
+        <div class="float-card float-card-bottom"><span class="status-ring"></span><div><b>Bo‘sh joylar</b><small>Demo ma’lumotlar</small></div><strong>12</strong></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 04</span><div class="hero-line"></div><span>SMART WAY TO REFUEL</span></div>
+    </section>
+
+    <section class="stats wrap">
+      <div><strong>24/7</strong><span>Ma’lumot ko‘rish imkoniyati</span></div><div><strong>03</strong><span>Gaz turi bo‘yicha filtr</span></div><div><strong>100%</strong><span>Qulay va sodda interfeys</span></div><div><strong>UZ</strong><span>O‘zbek tilidagi platforma</span></div>
+    </section>
+
+    <section class="section wrap" id="stations">
+      <div class="section-heading"><div><div class="eyebrow dark"><span></span> SHAHAR BO‘YLAB QIDIRING</div><h2>Gaz shoxobchalari</h2><p class="muted">Kerakli hudud va gaz turini tanlab, mos shoxobchalarni toping.</p></div><div class="result-count"><b id="resultCount">6</b><span>ta shoxobcha</span></div></div>
+      <div class="filter-panel">
+        <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Zapravka yoki hudud nomini yozing..."></label>
+        <select id="districtFilter"><option value="all">Barcha hududlar</option><option>Toshkent</option><option>Chilonzor</option><option>Yunusobod</option><option>Olmazor</option><option>Sergeli</option></select>
+        <select id="fuelFilter"><option value="all">Barcha gaz turlari</option><option value="metan">Metan (CNG)</option><option value="propan">Propan (LPG)</option></select>
+        <select id="statusFilter"><option value="all">Barcha holatlar</option><option value="open">Ishlayapti</option><option value="busy">Navbat bor</option><option value="closed">Vaqtincha yopiq</option></select>
+      </div>
+      <div class="notice"><span>ⓘ</span> Quyidagi zapravkalar, narxlar, bo‘sh joylar va vaqtlar sayt namoyishi uchun kiritilgan demo ma’lumotlardir. Ular real vaqt rejimida yangilanmaydi.</div>
+      <div class="station-grid" id="stationGrid"></div>
+    </section>
+
+    <section class="price-section" id="prices"><div class="wrap price-layout">
+      <div><div class="eyebrow"><span></span> OSON TAQQOSLANG</div><h2>Gaz narxlari</h2><p>Narxlarni oldindan ko‘rib, safaringizni rejalashtiring. Bu bo‘limdagi qiymatlar namuna sifatida berilgan.</p><a href="#stations" class="btn btn-light">Shoxobchalarni tanlash ↗</a></div>
+      <div class="price-cards">
+        <article class="price-card"><div class="fuel-symbol">CNG</div><span>METAN GAZ</span><strong>4 200 <small>so‘m / m³</small></strong><small class="price-caption">Namunaviy narx</small></article>
+        <article class="price-card featured"><div class="fuel-symbol">LPG</div><span>PROPAN GAZ</span><strong>6 500 <small>so‘m / litr</small></strong><small class="price-caption">Namunaviy narx</small></article>
+      </div>
+    </div></section>
+
+    <section class="section wrap" id="how"><div class="section-heading"><div><div class="eyebrow dark"><span></span> 3 ODDIY QADAM</div><h2>Qanday foydalaniladi?</h2><p class="muted">GAZLINE orqali kerakli ma’lumotni topish juda oson.</p></div></div>
+      <div class="steps"><article><div class="step-num">01</div><div class="step-icon">⌕</div><h3>Qidiring</h3><p>Hudud, zapravka nomi yoki gaz turini tanlang.</p></article><article><div class="step-num">02</div><div class="step-icon">◷</div><h3>Holatni tekshiring</h3><p>Bo‘sh joylar, taxminiy navbat va ish vaqtini ko‘ring.</p></article><article><div class="step-num">03</div><div class="step-icon">↗</div><h3>Bog‘laning</h3><p>Ma’lumotni aniqlashtirish uchun ko‘rsatilgan raqamga qo‘ng‘iroq qiling.</p></article></div>
+    </section>
+
+    <section class="cta-section"><div class="wrap cta"><div><div class="eyebrow"><span></span> SAVOLLARINGIZ BORMI?</div><h2>Biz bilan bog‘laning.</h2><p>Sayt bo‘yicha taklif yoki savollaringiz bo‘lsa, aloqaga chiqing.</p></div><a class="btn btn-primary" href="tel:+998939020444">☎ +998 93 902 04 44</a></div></section>
+  </main>
+
+  <footer id="contact"><div class="wrap footer-main"><div class="brand footer-brand"><span class="brand-mark">G</span><span>GAZ<span class="brand-accent">LINE</span><small>SMART STATION GUIDE</small></span></div><div><h4>Bo‘limlar</h4><a href="#stations">Zapravkalar</a><a href="#prices">Narxlar</a><a href="#how">Foydalanish</a></div><div><h4>Aloqa</h4><a href="tel:+998939020444">+998 93 902 04 44</a><a href="mailto:info@gazline.uz">info@gazline.uz</a></div><div><h4>Loyiha muallifi</h4><p class="author">Mutalibjonova Oisha</p><span class="muted-footer">GAZLINE web loyiha</span></div></div><div class="wrap footer-bottom"><span>© 2026 GAZLINE. Barcha huquqlar himoyalangan.</span><span>Demo loyiha · Real vaqt ma’lumotlari ulanmagan</span></div></footer>
+
+  <div class="modal" id="stationModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-box"><button class="modal-close" data-close>×</button><div id="modalContent"></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
